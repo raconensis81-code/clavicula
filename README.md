@@ -2,33 +2,37 @@
 
 Materiály k latinské lékařské terminologii.
 
-## Jak přidávat materiály
+## Tři tabulky
 
-1. **Tabulka `terminy.csv`** – jeden řádek = jeden termín. Otevírejte ji v Excelu a ukládejte jako *CSV UTF-8 (oddělený středníkem)*.
-2. **Soubory** (PDF, MP3, obrázky) patří do složky `materialy/<termin>/`, např. `materialy/ophthalmologia/`.
-3. **Videa, Wordwall, podcast** se sem nenahrávají – do tabulky se vloží jen odkaz (YouTube, Wordwall, Spotify…).
+Otevírejte je v Excelu a ukládejte jako *CSV UTF-8 (oddělený středníkem)*.
 
-## Pojmenování souborů
+| soubor | co obsahuje |
+|---|---|
+| `materialy.csv` | **jeden řádek = jeden materiál** (video, podcast, infografika, cvičení…) se štítky pro filtry |
+| `stitky.csv` | seznam povolených štítků pro filtry, s českým a anglickým názvem a popisem |
+| `terminy.csv` | slovník termínů: překlad a rozbor |
 
-- malá písmena, bez diakritiky, bez mezer (místo mezery pomlčka)
-- složka = termín přesně jako v tabulce: `ophthalmologia`
-- pevné názvy souborů:
-  - `infografika-cz.pdf`, `infografika-en.pdf`
-  - `vyslovnost.mp3`
-
-## Sloupce tabulky
+## Sloupce `materialy.csv`
 
 | sloupec | co do něj patří |
 |---|---|
-| termin | latinský termín (malými písmeny) |
-| preklad_cz / preklad_en | překlad |
-| tema | téma pro třídění (oko, srdce, směrové termíny…) |
-| rozbor | kmeny, spojovací samohláska, přípona: `ophthalm- + o + log- + -ia` |
-| video_cz / video_en | odkaz na YouTube |
-| infografika_cz / infografika_en | cesta k PDF v této složce |
-| vyslovnost | cesta k MP3 |
-| wordwall | odkaz na cvičení |
-| podcast | odkaz na díl podcastu |
-| poznamka | cokoli dalšího |
+| nazev | název materiálu, jak se zobrazí na webu |
+| jazyk | `CZ` nebo `EN` |
+| typ | video, podcast, infografika, cvičení, jiné |
+| obsah | skloňování a syntax, slovotvorba, slovní zásoba, práce s texty, výslovnost |
+| uroven | SŠ a SOŠ, VŠ Bc., VŠ Mgr. a vyšší |
+| system | tělní systém, nebo `obecné` |
+| obor | anatomie, klinická terminologie, patologie |
+| terminy | termíny, kterých se materiál týká |
+| odkaz | odkaz (YouTube, Wordwall, Spotify…) nebo cesta k souboru ve složce `materialy/` |
+| datum | datum zveřejnění `RRRR-MM-DD`; podle něj se plní novinky na úvodní stránce |
+| popis | jedna věta o obsahu |
 
-Materiál k více termínům (např. jedno video o čtyřech „středních“ termínech) se uvede u každého z nich se stejným odkazem.
+**Více hodnot v jedné buňce** oddělujte čárkou: `SŠ a SOŠ, VŠ Bc.`
+Hodnoty musí přesně odpovídat sloupci `cz` v `stitky.csv`, jinak je filtr nenajde.
+
+## Soubory
+
+- PDF, MP3 a obrázky patří do `materialy/<termin>/`, např. `materialy/ophthalmologia/infografika-cz.pdf`
+- malá písmena, bez diakritiky a mezer (místo mezery pomlčka)
+- videa, Wordwall a podcast se sem nenahrávají, jen odkaz v tabulce

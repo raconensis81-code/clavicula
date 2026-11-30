@@ -1,0 +1,32 @@
+﻿skupina;cz;en;popis_cz;popis_en
+jazyk;CZ;CZ;čeština;Czech
+jazyk;EN;EN;angličtina;English
+typ;video;video;;
+typ;podcast;podcast;;
+typ;infografika;infographic;;
+typ;cvičení;exercise;minihry a cvičení Wordwall;mini-games and Wordwall exercises
+typ;jiné;other;;
+obsah;skloňování a syntax;declension and syntax;;
+obsah;slovotvorba;word formation;;
+obsah;slovní zásoba;vocabulary;;
+obsah;práce s texty;working with texts;diagnózy, recepty, lékařské zprávy;diagnoses, prescriptions, medical reports
+obsah;výslovnost;pronunciation;;
+uroven;SŠ a SOŠ;secondary school;základní termíny, bez předchozí znalosti latiny;basic terms, no prior Latin needed
+uroven;VŠ Bc.;bachelor's;ošetřovatelství, porodní asistence a další bakalářské obory;nursing, midwifery and other bachelor's programmes
+uroven;VŠ Mgr. a vyšší;master's and above;všeobecné lékařství, zubní lékařství, navazující studium;general medicine, dentistry, graduate study
+system;obecné;general;gramatika a jevy bez vazby na orgánový systém;grammar and topics not tied to one body system
+system;kosterní;skeletal;;
+system;svalový;muscular;;
+system;oběhový;cardiovascular;;
+system;dýchací;respiratory;;
+system;trávicí;digestive;;
+system;močový;urinary;;
+system;pohlavní;reproductive;;
+system;nervový;nervous;;
+system;endokrinní;endocrine;;
+system;kožní;integumentary;;
+system;oko;eye;;
+system;ucho;ear;;
+obor;anatomie;anatomy;;
+obor;klinická terminologie;clinical terminology;;
+obor;patologie;pathology;;
