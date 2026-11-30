@@ -1,7 +1,7 @@
-﻿id;nazev;jazyk;typ;obsah;uroven;soustava;obor;terminy;odkaz;nahled;datum;popis
-ophthalmologia-video;Ophthalmologia – rozbor termínu;CZ;video;slovotvorba;SŠ a SOŠ, VOŠ a VŠ Bc.;smyslové orgány;klinická terminologie;ophthalmologia;;;;Krátké video: kmeny, spojovací samohláska, přípona
-ophthalmologia-video;Ophthalmologia – word analysis;EN;video;slovotvorba;VŠ magisterské (MUDr.);smyslové orgány;klinická terminologie;ophthalmologia;;;;Short video: roots, combining vowel, suffix
-stredni-terminy-video;Medius, intermedius, medialis, medianus;CZ;video;slovní zásoba;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie;medius, intermedius, medialis, medianus;;;;Čtyři „střední“ termíny a jejich rozlišení
-stupnovani-adjektiv-video;Stupňování adjektiv v anatomii;CZ;video;skloňování a syntax;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie;;;;;Komparativ v anatomických názvech
-ophthalmologia-infografika;Ophthalmologia – infografika;CZ;infografika;slovotvorba;SŠ a SOŠ, VOŠ a VŠ Bc.;smyslové orgány;klinická terminologie;ophthalmologia;soubory/ophthalmologia-infografika-cz.pdf;;;Shrnutí na jednu stranu A4 k tisku
-trenazer-predpon;Trenažér předpon;CZ;cvičení;slovotvorba;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie, klinická terminologie;;;;;Interaktivní procvičování latinských a řeckých předpon
+﻿id;nazev;rada;jazyk;typ;obsah;uroven;soustava;obor;terminy;odkaz;nahled;datum;popis
+ophthalmologia-video;Ophthalmologia – rozbor termínu;terminologie-srozumitelne;CZ;video;slovotvorba;SŠ a SOŠ, VOŠ a VŠ Bc.;smyslové orgány;klinická terminologie;ophthalmologia;;;;Krátké video: kmeny, spojovací samohláska, přípona
+ophthalmologia-video;Ophthalmologia – word analysis;terminologie-srozumitelne;EN;video;slovotvorba;VŠ magisterské (MUDr.);smyslové orgány;klinická terminologie;ophthalmologia;;;;Short video: roots, combining vowel, suffix
+stredni-terminy-video;Medius, intermedius, medialis, medianus;terminologiae-anatomicae-ianua;CZ;video;slovní zásoba;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie;medius, intermedius, medialis, medianus;;;;Čtyři „střední“ termíny a jejich rozlišení
+stupnovani-adjektiv-video;Stupňování adjektiv v anatomii;terminologie-srozumitelne;CZ;video;skloňování a syntax;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie;;;;;Komparativ v anatomických názvech
+ophthalmologia-infografika;Ophthalmologia – infografika;terminologie-srozumitelne;CZ;infografika;slovotvorba;SŠ a SOŠ, VOŠ a VŠ Bc.;smyslové orgány;klinická terminologie;ophthalmologia;soubory/ophthalmologia-infografika-cz.pdf;;;Shrnutí na jednu stranu A4 k tisku
+trenazer-predpon;Trenažér předpon;minihry;CZ;cvičení;slovotvorba;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie, klinická terminologie;;;;;Interaktivní procvičování latinských a řeckých předpon

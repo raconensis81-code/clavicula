@@ -2,7 +2,7 @@
 
 Materiály k latinské lékařské terminologii.
 
-## Tři tabulky
+## Tabulky
 
 Otevírejte je v Excelu a ukládejte jako *CSV UTF-8 (oddělený středníkem)*.
 
@@ -11,6 +11,7 @@ Otevírejte je v Excelu a ukládejte jako *CSV UTF-8 (oddělený středníkem)*.
 | `materialy.csv` | **jeden řádek = jeden materiál** (video, podcast, infografika, cvičení…) se štítky pro filtry |
 | `stitky.csv` | seznam povolených štítků pro filtry, s českým a anglickým názvem a popisem |
 | `terminy.csv` | slovník termínů: překlad a rozbor |
+| `rady.csv` | řady (dlaždice na úvodní stránce): název a podtitul CZ/EN, ikona, barva, pořadí |
 
 ## Sloupce `materialy.csv`
 
@@ -18,6 +19,7 @@ Otevírejte je v Excelu a ukládejte jako *CSV UTF-8 (oddělený středníkem)*.
 |---|---|
 | id | krátký název bez diakritiky, např. `ophthalmologia-video`; **CZ a EN verze téhož materiálu mají stejné id** |
 | nazev | název materiálu, jak se zobrazí na webu |
+| rada | id řady z `rady.csv`; prázdné = materiál mimo řady |
 | jazyk | `CZ` nebo `EN` |
 | typ | video, podcast, infografika, cvičení, jiné |
 | obsah | skloňování a syntax, slovotvorba, slovní zásoba, etymologie, práce s texty, výslovnost |
