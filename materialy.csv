@@ -1,7 +1,7 @@
-﻿nazev;jazyk;typ;obsah;uroven;system;obor;terminy;odkaz;datum;popis
-Ophthalmologia – rozbor termínu;CZ;video;slovotvorba;SŠ a SOŠ, VŠ Bc.;oko;klinická terminologie;ophthalmologia;;;Krátké video: kmeny, spojovací samohláska, přípona
-Ophthalmologia – word analysis;EN;video;slovotvorba;VŠ Bc., VŠ Mgr. a vyšší;oko;klinická terminologie;ophthalmologia;;;Short video: roots, combining vowel, suffix
-Medius, intermedius, medialis, medianus;CZ;video;slovní zásoba;VŠ Bc., VŠ Mgr. a vyšší;obecné;anatomie;medius, intermedius, medialis, medianus;;;Čtyři „střední“ termíny a jejich rozlišení
-Stupňování adjektiv v anatomii;CZ;video;skloňování a syntax;VŠ Bc., VŠ Mgr. a vyšší;obecné;anatomie;;;;Komparativ v anatomických názvech
-Ophthalmologia – infografika;CZ;infografika;slovotvorba;SŠ a SOŠ, VŠ Bc.;oko;klinická terminologie;ophthalmologia;materialy/ophthalmologia/infografika-cz.pdf;;Shrnutí na jednu stranu A4 k tisku
-Trenažér předpon;CZ;cvičení;slovotvorba;SŠ a SOŠ, VŠ Bc., VŠ Mgr. a vyšší;obecné;anatomie, klinická terminologie;;;;Interaktivní procvičování latinských a řeckých předpon
+﻿id;nazev;jazyk;typ;obsah;uroven;soustava;obor;terminy;odkaz;nahled;datum;popis
+ophthalmologia-video;Ophthalmologia – rozbor termínu;CZ;video;slovotvorba;SŠ a SOŠ, VOŠ a VŠ Bc.;smyslové orgány;klinická terminologie;ophthalmologia;;;;Krátké video: kmeny, spojovací samohláska, přípona
+ophthalmologia-video;Ophthalmologia – word analysis;EN;video;slovotvorba;VŠ magisterské (MUDr.);smyslové orgány;klinická terminologie;ophthalmologia;;;;Short video: roots, combining vowel, suffix
+stredni-terminy-video;Medius, intermedius, medialis, medianus;CZ;video;slovní zásoba;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie;medius, intermedius, medialis, medianus;;;;Čtyři „střední“ termíny a jejich rozlišení
+stupnovani-adjektiv-video;Stupňování adjektiv v anatomii;CZ;video;skloňování a syntax;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie;;;;;Komparativ v anatomických názvech
+ophthalmologia-infografika;Ophthalmologia – infografika;CZ;infografika;slovotvorba;SŠ a SOŠ, VOŠ a VŠ Bc.;smyslové orgány;klinická terminologie;ophthalmologia;soubory/ophthalmologia-infografika-cz.pdf;;;Shrnutí na jednu stranu A4 k tisku
+trenazer-predpon;Trenažér předpon;CZ;cvičení;slovotvorba;VOŠ a VŠ Bc., VŠ magisterské (MUDr.);obecné;anatomie, klinická terminologie;;;;;Interaktivní procvičování latinských a řeckých předpon

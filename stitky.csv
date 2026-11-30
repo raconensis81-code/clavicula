@@ -9,24 +9,26 @@ typ;jiné;other;;
 obsah;skloňování a syntax;declension and syntax;;
 obsah;slovotvorba;word formation;;
 obsah;slovní zásoba;vocabulary;;
+obsah;etymologie;etymology;původ a historie termínů;origin and history of terms
 obsah;práce s texty;working with texts;diagnózy, recepty, lékařské zprávy;diagnoses, prescriptions, medical reports
 obsah;výslovnost;pronunciation;;
 uroven;SŠ a SOŠ;secondary school;základní termíny, bez předchozí znalosti latiny;basic terms, no prior Latin needed
-uroven;VŠ Bc.;bachelor's;ošetřovatelství, porodní asistence a další bakalářské obory;nursing, midwifery and other bachelor's programmes
-uroven;VŠ Mgr. a vyšší;master's and above;všeobecné lékařství, zubní lékařství, navazující studium;general medicine, dentistry, graduate study
-system;obecné;general;gramatika a jevy bez vazby na orgánový systém;grammar and topics not tied to one body system
-system;kosterní;skeletal;;
-system;svalový;muscular;;
-system;oběhový;cardiovascular;;
-system;dýchací;respiratory;;
-system;trávicí;digestive;;
-system;močový;urinary;;
-system;pohlavní;reproductive;;
-system;nervový;nervous;;
-system;endokrinní;endocrine;;
-system;kožní;integumentary;;
-system;oko;eye;;
-system;ucho;ear;;
+uroven;VOŠ a VŠ Bc.;higher vocational and bachelor's;diplomovaný zdravotník, ošetřovatelství, porodní asistence a další obory;registered nurse, nursing, midwifery and other programmes
+uroven;VŠ magisterské (MUDr.);master's (MD);všeobecné lékařství;general medicine
+soustava;obecné;general;gramatika a jevy bez vazby na soustavu;grammar and topics not tied to one body system
+soustava;kosterní;skeletal;;
+soustava;svalová;muscular;;
+soustava;oběhová;cardiovascular;;
+soustava;dýchací;respiratory;;
+soustava;trávicí;digestive;;
+soustava;močová;urinary;;
+soustava;pohlavní;reproductive;;
+soustava;nervová;nervous;;
+soustava;endokrinní;endocrine;;
+soustava;kožní;integumentary;;
+soustava;lymfatická a imunitní;lymphatic and immune;;
+soustava;krev;blood;;
+soustava;smyslové orgány;sense organs;oko, ucho, čich, chuť;eye, ear, smell, taste
 obor;anatomie;anatomy;;
-obor;klinická terminologie;clinical terminology;;
-obor;patologie;pathology;;
+obor;klinická terminologie;clinical terminology;diagnózy, výkony, patologické stavy;diagnoses, procedures, pathological conditions
+obor;farmaceutická terminologie;pharmaceutical terminology;léky, recepty;drugs, prescriptions
